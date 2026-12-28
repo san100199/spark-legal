@@ -74,13 +74,13 @@
     <p>The game shows no ads.</p>
 
     <h2>Crash reports</h2>
-    <p>On a release build, the game can send crash and unhandled-error reports to Sentry so we can fix crashes. Those reports do not include the anonymous player id. They do not include info or warning logs as breadcrumbs, and they are not tied to the usage-analytics switch. Editor and development builds do not send these reports.</p>
+    <p>The game sends crash and exception reports to Unity Diagnostics so we can find and fix crashes. Diagnostics collects a unique installation-specific ID. Unity keeps that personal data for 90 days by default. These reports are not tied to the usage-analytics switch.</p>
 
     <h2>Who we share data with</h2>
     <ul>
       <li><strong>Unity</strong> (Unity Gaming Services): anonymous sign-in, Cloud Save, Cloud Code, leaderboards, remote config, and, if you opt in, analytics.</li>
       <li><strong>Apple</strong>: the App Store and StoreKit, for purchases, restores, and refunds.</li>
-      <li><strong>Sentry</strong>: crash reports, without the player id.</li>
+      <li><strong>Unity Diagnostics</strong>: crash and exception reports, including an installation-specific ID.</li>
     </ul>
     <p>We do not sell your personal information.</p>
 
